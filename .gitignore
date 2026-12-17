@@ -10,5 +10,5 @@ convert.js
 # OS
 .DS_Store
 Thumbs.db
-config.bat
 node_modules
+.env
