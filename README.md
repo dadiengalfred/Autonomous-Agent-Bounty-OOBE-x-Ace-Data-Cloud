@@ -28,7 +28,7 @@
 
 <br/>
 
-**[🚀 View Full Animated Project Page →](https://xaidenlabs.github.io/Autonomous-Agent-Bounty-OOBE-x-Ace-Data-Cloud/)**
+**[🚀 View Full Animated Project Page →](https://dadiengalfred.github.io/solana-intel-agent/)**
 
 <br/>
 
@@ -456,7 +456,7 @@ Volume is real economic activity. No wash trading. No artificial loops. Every se
 
 <div align="center">
 
-**[🚀 Full Animated Project Page](https://xaidenlabs.github.io/Autonomous-Agent-Bounty-OOBE-x-Ace-Data-Cloud/)** · **[SAP Explorer](https://explorer.oobeprotocol.ai)** · **[Ace Data Cloud](https://platform.acedata.cloud)**
+**[🚀 Full Animated Project Page](https://dadiengalfred.github.io/solana-intel-agent/)** · **[SAP Explorer](https://explorer.oobeprotocol.ai)** · **[Ace Data Cloud](https://platform.acedata.cloud)**
 
 <br/>
 
